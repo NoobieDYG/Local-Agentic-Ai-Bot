@@ -3,7 +3,7 @@ import requests
 BOT_TOKEN="Your token"
 TELEGRAM_API = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
 
-CHAT_ID="7562854582"
+CHAT_ID="your chat id"
 
 def  send_telgram_message(text):
     try:
