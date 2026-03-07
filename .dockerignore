@@ -1,0 +1,4 @@
+.gitignore
+data/pdfs
+__pycache__
+.vscode
