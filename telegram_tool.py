@@ -1,6 +1,6 @@
 import requests
 
-BOT_TOKEN="8733488484:AAFlEz2Wd-sZSJWHwVCwielOsnhLLtv-_4A"
+BOT_TOKEN="Your token"
 TELEGRAM_API = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
 
 CHAT_ID="7562854582"
