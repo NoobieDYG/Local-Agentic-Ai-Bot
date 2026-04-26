@@ -20,7 +20,7 @@ class Agent:
             context += f"\nSource: {r['source']} Page: {r['page']}\n{r['text']}\n"
         
         prompt = f"""
-You are an Islamic research assistant.
+You are an  research assistant.
 
 You must answer ONLY using the provided context.
 

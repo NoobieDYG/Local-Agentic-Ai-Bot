@@ -8,8 +8,8 @@ import os
 current_dir = os.getcwd()
 
 # Join the path to tesseract.exe and poppler-25.12.0
-#pytesseract.pytesseract.tesseract_cmd = os.path.join(current_dir, 'Program Files', 'Tesseract-OCR', 'tesseract.exe')
-#POPPLER_PATH = os.path.join(current_dir, 'poppler', 'poppler-25.12.0', 'Library','bin')
+pytesseract.pytesseract.tesseract_cmd = ""
+POPPLER_PATH = ''
 
 def clean_text(text):
 

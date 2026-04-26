@@ -1,9 +1,9 @@
 import requests
 
-BOT_TOKEN="Your token"
+BOT_TOKEN=""
 TELEGRAM_API = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
 
-CHAT_ID="your chat id"
+CHAT_ID=""
 
 def  send_telgram_message(text):
     try:
@@ -19,5 +19,4 @@ def  send_telgram_message(text):
     except Exception as e:
         print(f"Error sending Telegram message: {e}")
 
-if __name__ == "__main__":
-    send_telgram_message("Hello from Telegram Bot!")
+
